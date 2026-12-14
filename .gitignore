@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+resultado/
+sample-zip/
+escaneo_*/
+certificados_*/
+*.xlsx
